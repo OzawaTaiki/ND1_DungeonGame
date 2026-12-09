@@ -2,6 +2,7 @@ Binaries/
 DerivedDataCache/
 Intermediate/
 Saved/
+Scripts/
 .vs/
 *.sln
 *.VC.db
